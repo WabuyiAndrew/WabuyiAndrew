@@ -101,22 +101,14 @@ Modern web platform for GLITE Technology Group with interactive digital presenta
 **Live:** https://glitetechnology.vercel.app  
 **Repository:** https://github.com/WabuyiAndrew/glite-evolution
 
-### 🎮 Real-Time Pixel Match
-Real-time collaborative application with live synchronization and pixel matching features.
+**Live:** https://bonaa.onrender.com/  
+**Repository:** https://github.com/WabuyiAndrew/iot_sensor_hub
 
 **Live:** https://brelis.vercel.app  
-**Repository:** https://github.com/WabuyiAndrew/real-time-pixel-match
+**Repository:** https://github.com/WabuyiAndrew/brelisSheaButter
 
-### 🏥 BUMHCS
-Blockchain-enabled healthcare management system for secure collaboration and distributed workflows.
-
-**Repository:** https://github.com/WabuyiAndrew/BUMHCS
-
-### 🩺 VirtualKlinic
-Blockchain-based diagnostic collaboration platform for remote specialist consultations.
-
-### 🌱 Agrilink
-Agricultural marketplace platform focused on improving access to markets and digital trade for farmers.
+**Live:** https://brelis.vercel.app  
+**Repository:** https://github.com/WabuyiAndrew/EromoVenture2025
 
 **Repository:** https://github.com/WabuyiAndrew/Agrilink
 
@@ -164,6 +156,7 @@ I am open to:
 
 - **LinkedIn:** https://www.linkedin.com/in/wabuyi-andrew-95a2523a2/
 - **GitHub:** https://github.com/WabuyiAndrew
+- **https://wabuyiandrew.vercel.app/
 
 ---
 
