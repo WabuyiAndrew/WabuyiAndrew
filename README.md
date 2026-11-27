@@ -107,9 +107,6 @@ Modern web platform for GLITE Technology Group with interactive digital presenta
 **Live:** https://brelis.vercel.app  
 **Repository:** https://github.com/WabuyiAndrew/brelisSheaButter
 
-**Live:** https://brelis.vercel.app  
-**Repository:** https://github.com/WabuyiAndrew/EromoVenture2025
-
 **Repository:** https://github.com/WabuyiAndrew/Agrilink
 
 ### 🛰️ Geospatial Project
