@@ -114,11 +114,6 @@ Remote sensing and GIS project using Sentinel-2 imagery for vegetation and soil 
 
 **Repository:** https://github.com/WabuyiAndrew/Geospartial-Project
 
-### 📡 IoT Sensor Hub
-IoT monitoring project with sensor data integration and dashboard-based monitoring workflows.
-
-**Repository:** https://github.com/WabuyiAndrew/iot_sensor_hub
-
 ---
 
 ## Education
